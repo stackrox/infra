@@ -7,7 +7,7 @@ home: https://github.com/stackrox/infra
 sources:
   - https://github.com/stackrox/infra
 annotations:
-  acsDemoVersion: 5.0.0
+  acsDemoVersion: 5.0.1
   automationFlavorsVersion: 0.18.1
   ocpCredentialsMode: Passthrough
 dependencies:
