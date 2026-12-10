@@ -150,7 +150,7 @@
       value: e2-standard-8
       kind: optional
       help: |
-        [allowed machine types](https://source.redhat.com/departments/it/devit/it-infrastructure/itcloudservices/itpubliccloudpage/cloud/docs/consumer/gcp_list_of_allowed_machines_types)
+        Examples include `e2-standard-4`, `e2-standard-8`, and `e2-standard-16`. See the [allowed GCP machine types](https://url.corp.redhat.com/bab8f07).
 
     - name: k8s-version
       description: GKE kubernetes version
@@ -250,6 +250,8 @@
       description: the type of master nodes
       value: e2-standard-4
       kind: optional
+      help: |
+        Examples include `e2-standard-4` and `e2-standard-8`. See the [allowed GCP machine types](https://url.corp.redhat.com/bab8f07).
 
     - name: master-node-count
       description: number of master nodes
@@ -267,6 +269,8 @@
       description: the type of worker nodes
       value: e2-standard-8
       kind: optional
+      help: |
+        Examples include `e2-standard-8` and `n2-standard-8`. See the [allowed GCP machine types](https://url.corp.redhat.com/bab8f07).
 
     - name: worker-node-count
       description: number of worker nodes
@@ -666,6 +670,8 @@
       description: the type of master nodes
       value: n1-standard-16
       kind: optional
+      help: |
+        Examples include `n1-standard-8` and `n1-standard-16`. See the [allowed GCP machine types](https://url.corp.redhat.com/bab8f07).
 
     - name: master-node-count
       description: number of master nodes
@@ -676,6 +682,8 @@
       description: the type of worker nodes
       value: n1-standard-8
       kind: optional
+      help: |
+        Examples include `n1-standard-8` and `n2-standard-8`. See the [allowed GCP machine types](https://url.corp.redhat.com/bab8f07).
 
     - name: master-node-service-account
       description: GCP service account for master nodes
@@ -1142,14 +1150,11 @@
 
     - name: machine-type
       description: node machine type
-      value: custom-8-32768
+      value: n2-standard-8
       kind: optional
       help: |
-        Options are: custom-96-393216 custom-96-196608 custom-72-147456
-        custom-64-262144 custom-48-98304 custom-48-196608 custom-36-73728
-        custom-32-131072 custom-4-32768-ext custom-4-16384 custom-8-32768
-        custom-8-16384 custom-8-65536-ext custom-16-131072-ext custom-16-32768
-        custom-16-65536
+        OpenShift Dedicated supports `n2-standard-4`, `n2-standard-8`, and `n2-standard-16`
+        as worker types. All three are on the list of [allowed GCP machine types](https://url.corp.redhat.com/bab8f07).
 
     - name: gcp-region
       description: GCP Region to launch cluster into
