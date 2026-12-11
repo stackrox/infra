@@ -8,7 +8,7 @@ sources:
   - https://github.com/stackrox/infra
 annotations:
   acsDemoVersion: 5.0.1
-  automationFlavorsVersion: stable-3-g6ad0c21a6d-snapshot
+  automationFlavorsVersion: stable-4-gb7cb21b5e3-snapshot
   ocpCredentialsMode: Passthrough
 dependencies:
   - name: argo-workflows
